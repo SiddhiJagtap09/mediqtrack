@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717950296337",
+    "project_id": "mediqtrack-4903a",
+    "storage_bucket": "mediqtrack-4903a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717950296337:android:b0d539f7354c67e2f8ecb0",
+        "android_client_info": {
+          "package_name": "com.example.mediqtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwXFxcTOliSd7KO_rsGz0mnY-zos7y1k8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
